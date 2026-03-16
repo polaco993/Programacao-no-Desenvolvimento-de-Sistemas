@@ -1,0 +1,2 @@
+resultado = (4 / 3) * (3.14) * (5 ** 3)
+print(resultado)

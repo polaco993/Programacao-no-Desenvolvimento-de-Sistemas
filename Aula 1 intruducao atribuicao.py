@@ -10,7 +10,28 @@ print(resultado)
 
 #Expressoes sao quaisquer combinações de valor, variável e operadores
 resultado = numero + numero + 5
-resultado = (numero * (numero * numero) + 33)
+resultados = (numero * (numero * numero) + 33)
 
 #A instrução print mostra o programa no terminal
 print(numero)
+
+
+# Precedencia de operadores
+# Parenteses precendencia mais alta
+# Exponenciação
+# multiplicação e a Divisão
+# Adição e a Subtração
+
+# Concatenação de Strings
+nomeInteiro = nome + sobrenome
+print(nomeInteiro)
+
+
+# Multiplicações 
+
+
+
+
+
+
+
